@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #8ab4f8;
+    --accent-color: #3c4043;
+    --secondary-color: #e8eaed;
+    --tertiary-color: #9aa0a6;
+    --bg-color: #202124;
+    --border-color: #5f6368;
+}
+
+body {
+    margin: 0;
+    background: var(--bg-color);
+    color: var(--secondary-color);
+    font-family: "Roboto", sans-serif;
+}
+
+header {
+    padding: 2rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: rgba(32, 33, 36, 0.95);
+    transition: box-shadow 0.3s ease;
+    gap: 1rem;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    margin: 0;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.header-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.header-nav a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 700;
+    transition: color 0.2s ease, background-color 0.2s ease;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.header-nav a:hover {
+    color: #fff;
+    background-color: var(--accent-color);
+}
+
+.header-nav a.active {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+header.scrolled {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+form[role="search"] {
+    display: flex;
+    align-items: center;
+    background-color: var(--accent-color);
+    border: 1px solid var(--border-color);
+    border-radius: 2rem;
+    padding-left: 1rem;
+    transition: box-shadow 0.3s ease;
+}
+
+form[role="search"]:focus-within {
+    border-color: var(--primary-color);
+    background-color: var(--bg-color);
+}
+
+#input-busca {
+    flex-grow: 1;
+    padding: 0.75rem 0;
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--secondary-color);
+    width: 30rem;
+}
+
+#input-busca::placeholder {
+    color: var(--tertiary-color);
+    font-weight: 400;
+}
+
+#input-busca:focus {
+    outline: none;
+}
+
+#botao-busca {
+    padding: 0.75rem 1.5rem;
+    border-radius: 1rem;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    background-color: transparent;
+    color: var(--primary-color);
+}
+
+#botao-busca:hover {
+    background-color: var(--accent-color);
+}
+
+#botao-busca:active {
+    transform: scale(0.98);
+}
+
+main {
+    max-width: 80rem;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.intro h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.card {
+    background: var(--accent-color);
+    border-radius: 0.5rem;
+    margin-bottom: 1.25rem;
+    border: 1px solid var(--border-color);
+    display: flex;
+    opacity: 0; /* Começa invisível para a animação */
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+article:hover {
+    transform: translateY(-4px);
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    background-color: #4a4e52;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    padding: 1.5rem;
+    width: 100%;
+    display: flex;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card h2 {
+    margin-top: 0;
+    font-weight: 600;
+    font-size: 1.6rem;
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0.25rem;
+    color: var(--primary-color);
+}
+
+.card p {
+    margin: 0.5rem 0;
+    line-height: 1.6;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: var(--secondary-color);
+}
+
+.card p strong {
+    color: var(--tertiary-color);
+    font-weight: 400;
+}
+
+.saiba-mais-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    margin-top: auto;
+    padding-top: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: text-decoration 0.2s ease;
+}
+
+.card:hover .saiba-mais-link {
+    text-decoration: underline;
+}
+
+.card-link:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+    border-radius: 0.5rem;
+}
+
+.footer {
+    width: 100%;
+    color: var(--tertiary-color);
+    background-color: var(--bg-color);
+    padding: 1.5rem 1rem;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.copyright {
+    margin-top: 1.5rem;
+    font-size: 0.875rem;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        justify-content: center;
+        padding: 1rem;
+    }
+
+    header h1 {
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+
+    .header-nav {
+        margin-bottom: 1rem;
+    }
+
+    form[role="search"] {
+        width: 90vw;
+    }
+
+    #input-busca {
+        width: 90vw;
+        font-size: 1.2rem;
+    }
+
+    main {
+        padding: 1rem;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .intro h2 {
+        font-size: 1.8rem;
+    }
+
+    header h1 {
+        font-size: 1rem;
+        max-width: 70%;
+        word-wrap: break-word;
+    }
+
+    #input-busca,
+    #input-busca::placeholder {
+        font-size: 1rem;
+    }
+
+    .card h2 {
+        font-size: 1.3rem;
+    }
+    
+    form[role="search"] {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 1rem;
+        background-color: transparent;
+        border: none;
+    }
+
+    .copyright {
+        font-size: 0.8rem;
+    }
+
+    #botao-busca {
+        width: 100%;
+        background-color: var(--accent-color);
+        color: var(--primary-color);
+        padding: 0.75rem;
+    }
+}

@@ -1,0 +1,76 @@
+[
+{ 
+
+    "nome": "JavaScript",
+    "descricao":"Linguagem essencial para o desenvolvimento web, permite criar páginas interativas e dinâmicas que rodam diretamente no navegador.",
+    "ano": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+},
+{
+    "nome": "Python",
+    "descricao":"Famosa por sua sintaxe limpa e legível, é amplamente usada em desenvolvimento web, ciência de dados, inteligência artificial e automação.",
+    "ano": 1991,
+    "link": "https://docs.python.org/pt-br/3/" 
+},
+{
+    "nome": "Java",
+    "descricao": "Plataforma robusta e orientada a objetos, ideal para grandes sistemas corporativos, aplicações Android e sistemas distribuídos.",
+    "ano": 1995,
+    "link": "https://docs.oracle.com/en/java/"
+},
+{
+    "nome": "C++",
+    "descricao": "Extensão da linguagem C, oferece alto desempenho e controle de baixo nível, sendo a escolha para jogos, motores gráficos e sistemas críticos.",
+    "ano": 1985,
+    "link": "https://isocpp.org/"
+},
+{
+    "nome": "C#",
+    "descricao": "Criada pela Microsoft, é a linguagem principal do ecossistema .NET, usada para criar aplicações Windows, serviços web e jogos com o motor Unity.",
+    "ano": 2000,
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp"
+},
+{
+    "nome": "Ruby",
+    "descricao": "Conhecida pela sintaxe elegante que prioriza a felicidade do desenvolvedor, é a base do famoso framework web Ruby on Rails.",
+    "ano": 1995,
+    "link": "https://www.ruby-lang.org/pt/"
+},
+{
+    "nome": "TypeScript",
+    "descricao": "Um superconjunto do JavaScript que adiciona tipos estáticos, ajudando a construir aplicações mais seguras e escaláveis com ferramentas avançadas.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/pt/docs"
+},
+{
+    "nome": "PHP",
+    "descricao": "Linguagem de script focada no desenvolvimento web do lado do servidor, sendo a força por trás de sistemas como WordPress e Drupal.",
+    "ano": 1995,
+    "link": "https://www.php.net/manual/pt_BR/"
+},
+{
+    "nome": "Swift",
+    "descricao": "Linguagem moderna, segura e de alto desempenho criada pela Apple para desenvolver aplicativos para iOS, macOS, watchOS e tvOS.",
+    "ano": 2014,
+    "link": "https://developer.apple.com/swift/documentation/"
+},
+{
+    "nome": "Go",
+    "descricao": "Criada pelo Google, é focada em simplicidade e eficiência para programação concorrente, ideal para microsserviços e ferramentas de infraestrutura.",
+    "ano": 2009,
+    "link": "https://go.dev/doc/"
+},
+{
+    "nome": "Kotlin",
+    "descricao": "Linguagem moderna e pragmática que roda na JVM. É a linguagem oficial do Google para desenvolvimento Android nativo.",
+    "ano": 2011,
+    "link": "https://kotlinlang.org/docs/home.html"
+},
+{
+    "nome": "Rust",
+    "descricao": "Focada em segurança de memória, velocidade e concorrência, é ideal para sistemas de baixo nível, garantindo performance sem sacrificar a confiabilidade.",
+    "ano": 2010,
+    "link": "https://doc.rust-lang.org/book/"
+}
+]
+    
